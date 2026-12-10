@@ -1,0 +1,25 @@
+.site-nav {
+    display: flex;
+    font-size: xx-large;
+    gap: 16px;
+    align-items: center;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: inherit;
+} 
+
+.nav-link:hover {
+    color: #00a767;
+}
+
+.header-title {
+    font-weight: bold;
+    text-decoration: none;
+    color: #fffaf0;
+}
+
+.header-title:hover {
+    color: #00a767;
+}

@@ -1,0 +1,7 @@
+
+
+.page-description { font-size: 1rem; margin-bottom: 1rem; }
+
+.profil-buttons { display: flex; gap: 0.5rem; }
+
+.profil-button { padding: 0.5rem 1rem; font-size: 1rem; cursor: pointer; }

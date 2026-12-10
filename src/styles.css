@@ -1,0 +1,24 @@
+/* CHARTE LUMEN — base fournie, à adapter et compléter */
+:root { font-family: system-ui, -apple-system, Segoe UI, sans-serif; color: #162c35; background: #f7f5ef; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.55; }
+.site-header { background: #162c35; color: #fffaf0; padding: 1rem max(1.25rem, calc((100vw - 1100px)/2)); display: flex; justify-content: space-between; }
+.brand { font-size: 1.45rem; font-weight: 850; letter-spacing: .04em; margin: 0; }
+.brand span { display: block; font-size: .73rem; font-weight: 400; letter-spacing: .08em; color: #e7d3a2; text-transform: uppercase; }
+.container { max-width: 1100px; margin: 0 auto; padding: clamp(1.25rem, 3vw, 3rem); }
+.eyebrow { color: #78602f; font-size: .8rem; letter-spacing: .09em; text-transform: uppercase; font-weight: 750; }
+h1 { line-height: 1.15; font-size: clamp(2rem, 5vw, 3.5rem); }
+.hint { color: #5b686e; }
+button, input, select { font: inherit; }
+button, select { cursor: pointer; }
+a { color: #245d64; }
+:focus-visible { outline: 3px solid #d87d29; outline-offset: 3px; }
+/* À compléter : navigation, grille de cartes, responsive et états de chargement/erreur. */
+.page-title{
+    text-align: center;
+    font-size: 4vw;
+}
+
+.root {
+    display: flex; flex-direction: column; justify-content: space-between; min-height: 100vh;
+}
